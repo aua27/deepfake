@@ -1,0 +1,74 @@
+# ===========================
+# Virtual Environments
+# ===========================
+.venv/
+.venv_audio/
+.venv_cpu/
+venv_text/
+graphs/FibVID-main/venv/
+
+# ===========================
+# Data & Preprocessed Assets
+# ===========================
+data/
+text/
+
+# ===========================
+# Model Weights & Checkpoints
+# ===========================
+models/
+*.pt
+*.pth
+*.safetensors
+*.zip
+
+# ===========================
+# Cached Embeddings
+# ===========================
+*.npz
+*.npy
+
+# ===========================
+# Training Outputs
+# ===========================
+outputs/
+outputs_faces_v3/
+outputs_faces_v4/
+outputs_small/
+outputs_vit/
+
+# ===========================
+# Generated / Large CSVs
+# ===========================
+audio_fake.csv
+audio_real.csv
+audio_labels.csv
+audio_labels_small.csv
+scores.csv
+scores_small.csv
+top5_most_fake.csv
+top5_most_real.csv
+myvideo_scores.csv
+flagged_files.txt
+project_tree.txt
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ===========================
+# IDE / OS
+# ===========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
