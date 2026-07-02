@@ -1,7 +1,0 @@
-torch>=1.13.0
-transformers>=4.30.0
-datasets>=2.11.0
-scikit-learn>=1.1.0
-pandas>=1.5.0
-tqdm
-wandb; extra == "optional"

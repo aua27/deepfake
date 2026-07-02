@@ -7,13 +7,13 @@ Robust multiclass preprocessing for fake.csv.
 - Keeps original multiclass labels from 'type' (or 'label') and assigns stable label_id values.
 - Performs stratified train/val/test split (defaults: 80/10/10).
 - Writes:
-    C:\Projects\deepfake\data\text\train.csv
+    C:\Projects\deepfake_edit_edit\data\text\train.csv
     ...\val.csv
     ...\test.csv
     ...\label_id_map.json
 
 Usage:
-    python .\scripts\preprocess_multiclass.py --input "C:\Projects\deepfake\text\fake.csv" --outdir "C:\Projects\deepfake\data\text"
+    python .\scripts\preprocess_multiclass.py --input "text\fake.csv" --outdir "data\text"
 """
 import os
 import argparse
@@ -101,8 +101,8 @@ def write_splits(train_df, val_df, test_df, outdir, label_id_map):
 
 def main():
     parser = argparse.ArgumentParser(description="Preprocess multiclass text CSV for embedding/classifier training.")
-    parser.add_argument("--input", default=r"C:\Projects\deepfake\text\fake.csv", help="Input CSV path")
-    parser.add_argument("--outdir", default=r"C:\Projects\deepfake\data\text", help="Output directory for splits")
+    parser.add_argument("--input", default="text/fake.csv", help="Input CSV path")
+    parser.add_argument("--outdir", default="data/text", help="Output directory for splits")
     parser.add_argument("--seed", type=int, default=42, help="Random seed")
     parser.add_argument("--test-size", type=float, default=0.10, help="Test set fraction")
     parser.add_argument("--val-size", type=float, default=0.10, help="Validation set fraction")

@@ -5,18 +5,37 @@
 .venv_audio/
 .venv_cpu/
 venv_text/
-graphs/FibVID-main/venv/
 
 # ===========================
 # Data & Preprocessed Assets
+# (FaceForensics++ videos are under EULA — never commit)
 # ===========================
 data/
 text/
+vids/
+demo_input/
+temp_audio/
+
+# ===========================
+# Local working notes / reports
+# ===========================
+AUDIT_PLAN.md
+docs/
+skill-observations/
+report.json
+smoke_*.json
+
+# ===========================
+# Media (FF++ EULA — never commit videos)
+# ===========================
+*.mp4
+test/
 
 # ===========================
 # Model Weights & Checkpoints
 # ===========================
 models/
+video_model/
 *.pt
 *.pth
 *.safetensors

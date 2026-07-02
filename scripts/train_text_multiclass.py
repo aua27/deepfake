@@ -162,9 +162,9 @@ def save_probs_and_embeddings(uuids, embeddings, labels_str, labels_id, label_id
 # ---------- Main ----------
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data-dir", default=r"C:\Projects\deepfake\data\text_collapsed")
+    parser.add_argument("--data-dir", default="data/text_collapsed")
     parser.add_argument("--model-name", default="distilbert-base-uncased")
-    parser.add_argument("--output-dir", default=r"C:\Projects\deepfake\outputs\text_model")
+    parser.add_argument("--output-dir", default="outputs/text_model")
     parser.add_argument("--max-len", type=int, default=128)
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--device", default="cpu")

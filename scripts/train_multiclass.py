@@ -29,9 +29,9 @@ def mean_pooling(last_hidden_state, attention_mask):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--data-dir", default=r"C:\Projects\deepfake\data\text")
+    p.add_argument("--data-dir", default="data/text")
     p.add_argument("--model-name", default="distilbert-base-uncased")
-    p.add_argument("--output-dir", default=r"C:\Projects\deepfake\outputs\text_model\multiclass")
+    p.add_argument("--output-dir", default="outputs/text_model/multiclass")
     p.add_argument("--epochs", type=int, default=3)
     p.add_argument("--batch-size", type=int, default=8)
     p.add_argument("--max-len", type=int, default=128)

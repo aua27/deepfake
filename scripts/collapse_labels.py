@@ -2,8 +2,8 @@
 import pandas as pd, os, json
 from sklearn.model_selection import train_test_split
 
-INFILE = r"C:\Projects\deepfake\text\fake.csv"
-OUTDIR = r"C:\Projects\deepfake\data\text_collapsed"
+INFILE = "text/fake.csv"
+OUTDIR = "data/text_collapsed"
 os.makedirs(OUTDIR, exist_ok=True)
 
 print("Reading:", INFILE)

@@ -1,10 +1,10 @@
 # scripts/preprocess_text.py
 """
-Preprocess the CSV at C:\Projects\deepfake\text\fake.csv (default).
+Preprocess the CSV at C:\Projects\deepfake_edit_edit\text\fake.csv (default).
 - Creates `text_input` = title + " — " + text
 - Uses `type` column as label source and maps to binary `label` (0 = real, 1 = fake)
 - Stratified splits into train/val/test (defaults 80/10/10)
-- Writes CSVs to outdir (default: C:\Projects\deepfake\data\text)
+- Writes CSVs to outdir (default: C:\Projects\deepfake_edit_edit\data\text)
 - Prints detailed mapping and class counts; exits if only a single class present.
 """
 import os
@@ -94,8 +94,8 @@ def build_label_mapping(unique_vals):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", default=r"C:\Projects\deepfake\text\fake.csv", help="Path to CSV file")
-    parser.add_argument("--outdir", default=r"C:\Projects\deepfake\data\text", help="Output directory for train/val/test")
+    parser.add_argument("--input", default="text/fake.csv", help="Path to CSV file")
+    parser.add_argument("--outdir", default="data/text", help="Output directory for train/val/test")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--test-size", type=float, default=0.10)
     parser.add_argument("--val-size", type=float, default=0.10)
